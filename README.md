@@ -15,14 +15,8 @@ This revision was created as part of a university class by professor Caspar van 
 
 1. **To create a derivative theory**, please fork the repository
 
-If you fork the repository, please cite this repository (see below), and add it as a related work (below and by adding the appropriate metadata on 'Zenodo').
-
-By participating in this project, you agree to abide by the [Contributor Covenant](https://www.contributor-covenant.org/version/2/0/code_of_conduct.html).
-
 ## Related works
 
-Optionally, cite the canonical reference for the theory implemented in this repository here. This is redundant with adding the cross-reference in 'Zenodo', but may be useful nonetheless.
-
-## Citing this work
-
-See this project's 'Zenodo' page for the preferred citation.
+Thompson, J. K., Heinberg, L. J., Altabe, M., & Tantleff-Dunn, S. (1999). Exacting beauty: 
+Theory, assessment, and treatment of body image disturbance. American Psychological 
+Association. https://doi.org/10.1037/10312-000 
