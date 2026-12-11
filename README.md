@@ -4,17 +4,16 @@
 
 This is a FAIR theory, see Van Lissa et al., in preparation.
 
+
 # Interoperability
 
-Explain what the theory can be reused for, and how.
-
+This is a revised formal account of the Tripartite Influence Model of Body Image, a verbal theory first presented by J. Kevin Thompson (1999).
+It can be used to predict and understand the development of eating disorders based on psychosocial influences. 
 # Contributing
 
-If you want to contribute to this project, please get involved. You can do so in three ways:
+This revision was created as part of a university class by professor Caspar van Lissa and will likely not be updated by myself. However, revision is recommended and invited.
 
-1. **To discuss the current implementation and discuss potential changes**, file a 'GitHub' issue
-2. **To directly propose changes**, send a pull request containing the proposed changes
-3. **To create a derivative theory**, please fork the repository
+1. **To create a derivative theory**, please fork the repository
 
 If you fork the repository, please cite this repository (see below), and add it as a related work (below and by adding the appropriate metadata on 'Zenodo').
 
