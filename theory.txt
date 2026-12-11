@@ -1,0 +1,25 @@
+
+dag {
+behavioral_symptoms
+body_dissatisfaction
+comparison_frequency
+family_pressure
+ideal_internalization
+media_pressure
+peer_pressure
+relationship_to_food
+body_dissatisfaction -> behavioral_symptoms
+body_dissatisfaction -> relationship_to_food
+comparison_frequency -> body_dissatisfaction
+family_pressure -> body_dissatisfaction
+family_pressure -> comparison_frequency
+family_pressure -> ideal_internalization
+ideal_internalization -> body_dissatisfaction
+media_pressure -> body_dissatisfaction
+media_pressure -> comparison_frequency
+media_pressure -> ideal_internalization
+peer_pressure -> body_dissatisfaction
+peer_pressure -> comparison_frequency
+peer_pressure -> ideal_internalization
+relationship_to_food -> behavioral_symptoms
+}
